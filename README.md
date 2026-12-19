@@ -6,7 +6,7 @@ This application helped me learn and put into practice how to develop and integr
 
 💻 **Live Demo:** [Spotify Clone Website ↗](https://spotify-clone-hllg.onrender.com/)
 
-![Spotofy Clone Preview](https://res.cloudinary.com/dx29auvvm/image/upload/v1797564152/spotify-clone-portfolio-cover-2_nigacv.png)
+![Spotify Clone Preview](https://res.cloudinary.com/dx29auvvm/image/upload/v1797564152/spotify-clone-portfolio-cover-2_nigacv.png)
 
 ## ✨ Features
 
